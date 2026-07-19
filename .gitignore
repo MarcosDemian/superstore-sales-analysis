@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+
+# Python cache
+*.pyc
