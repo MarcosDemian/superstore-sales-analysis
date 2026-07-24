@@ -75,12 +75,24 @@ También se analizaron las limitaciones del dataset, detectando la ausencia de i
 
 ## Objetivos
 
-* [ ] Analizar ventas por categoría.
-* [ ] Analizar ganancias por categoría.
+* [x] Analizar ventas por categoría.
+* [x] Analizar ganancias por categoría.
+* [x] Analizar el margen de ganancia por categoría.
+* [x] Investigar la rentabilidad de la categoría Furniture.
+* [x] Analizar descuentos promedio por subcategoría.
+* [x] Identificar los productos con mayores pérdidas.
 * [ ] Analizar ventas por región y ciudad.
 * [ ] Analizar métodos de envío.
 * [ ] Analizar la evolución temporal de las ventas.
-* [ ] Responder las primeras preguntas de negocio mediante SQL.
+* [ ] Responder nuevas preguntas de negocio mediante SQL.
+
+## Hallazgos
+
+* Technology presentó el mayor volumen de ventas y ganancias.
+* Furniture obtuvo un margen de ganancia (2.32%) considerablemente inferior al de Technology (17.39%) y Office Supplies (17.13%).
+* Las subcategorías **Tables** y **Bookcases** concentraron las mayores pérdidas dentro de Furniture.
+* Estas mismas subcategorías registraron los descuentos promedio más altos, lo que sugiere una posible relación entre la política de descuentos y la baja rentabilidad.
+* Se identificaron los productos con mayores pérdidas dentro de ambas subcategorías, permitiendo profundizar el análisis hasta el nivel de producto.
 
 ---
 
