@@ -71,7 +71,7 @@ También se analizaron las limitaciones del dataset, detectando la ausencia de i
 
 ---
 
-# Sprint 3 - Análisis Exploratorio (EDA) 🚧
+# Sprint 3 - Análisis Exploratorio (EDA) ✅
 
 ## Objetivos
 
@@ -87,10 +87,12 @@ También se analizaron las limitaciones del dataset, detectando la ausencia de i
 * [x] Analizar ventas por estado.
 * [x] Analizar Top 10 ciudades.
 * [x] Analizar métodos de envío.
-* [ ] Analizar segmentos de clientes.
-* [ ] Analizar márgenes por segmento.
-* [ ] Analizar descuentos por categoría.
-* [ ] Analizar la relación entre descuentos y ganancias.
+* [x] Analizar segmentos de clientes.
+* [x] Analizar márgenes por segmento.
+* [x] Analizar descuentos promedio por categoría.
+* [x] Analizar la relación entre descuentos y ganancias.
+* [x] Identificar los productos más rentables.
+* [x] Identificar los productos con mayores ventas.
 
 ## Hallazgos
 
@@ -106,6 +108,23 @@ También se analizaron las limitaciones del dataset, detectando la ausencia de i
 * New York City lidera ampliamente las ventas y ganancias entre todas las ciudades.
 * Philadelphia, Houston y Chicago presentan pérdidas a pesar de registrar un volumen importante de ventas.
 * Standard Class es el método de envío con mayor volumen de ventas y ganancias.
+* El segmento **Consumer** lidera en ventas, mientras que **Home Office** obtuvo el mayor margen de ganancia.
+* Furniture registró el mayor descuento promedio entre las categorías.
+* Los descuentos elevados (principalmente superiores al 30%) muestran una fuerte asociación con ganancias negativas.
+* El producto **Canon imageCLASS 2200 Advanced Copier** lideró tanto en ventas como en ganancias, consolidándose como el producto más rentable del dataset.
+
+---
+
+# Sprint 4 - Python y Pandas 🚧
+
+## Objetivos
+
+* [ ] Importar el dataset con Pandas.
+* [ ] Realizar la limpieza de datos en Python.
+* [ ] Replicar parte del EDA utilizando Pandas.
+* [ ] Crear visualizaciones con gráficos.
+* [ ] Comparar resultados entre SQL y Python.
+* [ ] Preparar los datos para Power BI.
 
 ---
 
